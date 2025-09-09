@@ -1,0 +1,32 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Compiled Go binaries
+*.test
+*.prof
+
+# Go module cache
+/pkg/mod/
+
+# Build outputs
+/bin/
+/obj/
+
+# Log files
+*.log
+
+# Editor/IDE specific files
+.idea/ # IntelliJ IDEA
+.vscode/ # Visual Studio Code
+.DS_Store # macOS
+Thumbs.db # Windows
+
+# Dependency management tools (if not using Go modules exclusively)
+# Gopkg.lock
+# Gopkg.toml
+
+# Test cache
+/go.work.sum
